@@ -1,8 +1,8 @@
-﻿# Muse Ã— OpenMuse
+# Muse Ã— OpenMuse
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-[![Muse Ã— OpenMuse](guia/assets/banner.jpg)](https://inematds.github.io/openmuse-vs-muse/guia/)
+[![Muse Ã— OpenMuse](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-openmuse-vs-muse/guia/)
 
 AnÃ¡lise comparativa entre o **Meta Muse**, agente pessoal de IA da Meta lanÃ§ado em 8/set/2026, e o
 **OpenMuse**, alternativa open source da CopilotKit sob licenÃ§a MIT, com cada afirmaÃ§Ã£o checada em
@@ -10,7 +10,7 @@ fonte primÃ¡ria em 28/09/2026.
 
 ## ðŸ“– Guia
 
-PÃ¡gina completa (comparaÃ§Ã£o, validaÃ§Ãµes e como rodar o OpenMuse): **https://inematds.github.io/openmuse-vs-muse/guia/**
+PÃ¡gina completa (comparaÃ§Ã£o, validaÃ§Ãµes e como rodar o OpenMuse): **https://linnoff88-dev.github.io/arckhe-openmuse-vs-muse/guia/**
 
 ## ConteÃºdo
 
@@ -29,8 +29,8 @@ RepositÃ³rio comparado: [CopilotKit/openmuse](https://github.com/CopilotKit/op
 
 ---
 
-AnÃ¡lise independente Â· [INEMA.CLUB](https://inema.club)
+AnÃ¡lise independente Â· [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/)
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
